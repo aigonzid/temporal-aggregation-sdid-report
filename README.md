@@ -12,11 +12,11 @@ The notebook is the main entry point. It explains the design, fits SDID to one s
 
 ### 1. Set up Python
 
-Clone this branch or download its ZIP archive from GitHub and extract it into a local folder. For example, in a terminal:
+Clone this repository or download its ZIP archive from GitHub and extract it into a local folder. For example, in a terminal:
 
 ```bash
-git clone --branch submission https://github.com/aigonzid/temporal-aggregation-sdid.git
-cd temporal-aggregation-sdid
+git clone https://github.com/aigonzid/temporal-aggregation-sdid-report.git
+cd temporal-aggregation-sdid-report
 ```
 
 The original simulations used Python 3.12.3. Run the following commands from the repository root (the folder containing `replication.ipynb`). Choose one of the two installation options.
