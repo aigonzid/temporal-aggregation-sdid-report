@@ -1,0 +1,16 @@
+# PEP 8 limits for code and flowing comments/docstrings.
+line-length = 79
+target-version = "py312"
+
+[lint]
+select = ["E", "F", "I", "W"]
+
+[lint.pycodestyle]
+max-doc-length = 72
+
+[lint.per-file-ignores]
+# These entry points locate src/ before importing the local package.
+"replication.ipynb" = ["E402"]
+"scripts/run_simulations.py" = ["E402"]
+"scripts/run_weight_diagnostics.py" = ["E402"]
+"scripts/validate.py" = ["E402"]

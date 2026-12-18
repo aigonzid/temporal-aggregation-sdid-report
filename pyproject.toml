@@ -1,0 +1,37 @@
+[project]
+name = "temporal-did"
+version = "0.1.0"
+description = "Temporal aggregation in synthetic and doubly robust difference-in-differences: Monte Carlo study"
+readme = "README.md"
+authors = [
+    { name = "Andrés González-Ide" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "matplotlib>=3.11.2",
+    "numba>=0.68.1",
+    "numpy>=2.5.4",
+    "pandas>=3.1.1",
+    "pyarrow>=26.0.1",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.18.1",
+    "statsmodels>=0.15.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "drdid>=1.1.7",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "nbclient>=0.11.0",
+    "nbformat>=5.11.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

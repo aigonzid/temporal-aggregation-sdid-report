@@ -1,0 +1,582 @@
+{
+ "scenarios": {
+  "A0": {
+   "description": "very high persistence, low transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.98,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 105000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 262.2,
+   "finished": "2026-11-15T00:43:49+00:00"
+  },
+  "B0": {
+   "description": "very high persistence, high transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.98,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 106000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 242.6,
+   "finished": "2026-11-15T00:47:52+00:00"
+  },
+  "A": {
+   "description": "high persistence, low transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 101000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 286.0,
+   "finished": "2026-11-15T00:52:39+00:00"
+  },
+  "B": {
+   "description": "high persistence, high transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 102000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 258.9,
+   "finished": "2026-11-15T00:56:59+00:00"
+  },
+  "C": {
+   "description": "low persistence, low transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 103000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 284.1,
+   "finished": "2026-11-15T01:01:44+00:00"
+  },
+  "D": {
+   "description": "low persistence, high transitory noise",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 104000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 267.4,
+   "finished": "2026-11-15T01:06:12+00:00"
+  },
+  "S": {
+   "description": "scenario A with strong unit-specific seasonality",
+   "kind": "main",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 1.0,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 201000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 317.0,
+   "finished": "2026-11-15T01:11:29+00:00"
+  },
+  "TA": {
+   "description": "July adoption; high persistence, low transitory noise",
+   "kind": "timing",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 54,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 301000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 334.0,
+   "finished": "2026-11-15T01:17:04+00:00"
+  },
+  "TD": {
+   "description": "July adoption; low persistence, high transitory noise",
+   "kind": "timing",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 54,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "base_seed": 304000,
+   "n_reps": 2000,
+   "n_failures": 0,
+   "runtime_sec": 301.3,
+   "finished": "2026-11-15T01:22:07+00:00"
+  }
+ },
+ "environment": {
+  "python": "3.12.3",
+  "platform": "Linux-6.18.44-fc-v470-x86_64-with-glibc2.39",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "pandas": "3.1.1",
+  "numba": "0.68.1",
+  "joblib": "1.6.0",
+  "statsmodels": "0.15.0",
+  "scikit-learn": "1.9.1"
+ }
+}

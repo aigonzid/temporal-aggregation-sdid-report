@@ -1,0 +1,931 @@
+{
+ "conditions": {
+  "A": {
+   "description": "high persistence, low transitory noise; N=100, T_pre=60 (paired with main run)",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 101000,
+   "n_reps": 1000,
+   "n_failures": 0,
+   "runtime_sec": 296.3,
+   "finished": "2026-11-15T12:44:05+00:00"
+  },
+  "A-N40": {
+   "description": "high persistence, low transitory noise; N=40 (about 30 controls)",
+   "params": {
+    "n_units": 40,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 4,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 101040,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 104.1,
+   "finished": "2026-11-15T14:00:02+00:00"
+  },
+  "A-N260": {
+   "description": "high persistence, low transitory noise; N=260 (about 195 controls)",
+   "params": {
+    "n_units": 260,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 101260,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 339.0,
+   "finished": "2026-11-15T12:51:22+00:00"
+  },
+  "A-T24": {
+   "description": "high persistence, low transitory noise; pre-period truncated to 24 months",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {
+    "T_pre": 24
+   },
+   "base_seed": 101000,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 64.3,
+   "finished": "2026-11-15T12:52:27+00:00"
+  },
+  "B": {
+   "description": "high persistence, high transitory noise; N=100, T_pre=60 (paired with main run)",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 102000,
+   "n_reps": 1000,
+   "n_failures": 0,
+   "runtime_sec": 297.4,
+   "finished": "2026-11-15T12:57:25+00:00"
+  },
+  "B-N40": {
+   "description": "high persistence, high transitory noise; N=40 (about 30 controls)",
+   "params": {
+    "n_units": 40,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 4,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 102040,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 134.8,
+   "finished": "2026-11-15T14:02:17+00:00"
+  },
+  "B-N260": {
+   "description": "high persistence, high transitory noise; N=260 (about 195 controls)",
+   "params": {
+    "n_units": 260,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 102260,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 315.8,
+   "finished": "2026-11-15T13:04:53+00:00"
+  },
+  "B-T24": {
+   "description": "high persistence, high transitory noise; pre-period truncated to 24 months",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {
+    "T_pre": 24
+   },
+   "base_seed": 102000,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 73.5,
+   "finished": "2026-11-15T13:06:07+00:00"
+  },
+  "D": {
+   "description": "low persistence, high transitory noise; N=100, T_pre=60 (paired with main run)",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 104000,
+   "n_reps": 1000,
+   "n_failures": 0,
+   "runtime_sec": 407.4,
+   "finished": "2026-11-15T13:12:55+00:00"
+  },
+  "D-N40": {
+   "description": "low persistence, high transitory noise; N=40 (about 30 controls)",
+   "params": {
+    "n_units": 40,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 4,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 104040,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 163.1,
+   "finished": "2026-11-15T14:05:01+00:00"
+  },
+  "D-N260": {
+   "description": "low persistence, high transitory noise; N=260 (about 195 controls)",
+   "params": {
+    "n_units": 260,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 104260,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 361.7,
+   "finished": "2026-11-15T13:21:49+00:00"
+  },
+  "D-T24": {
+   "description": "low persistence, high transitory noise; pre-period truncated to 24 months",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 0.0,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.98,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 0.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.3,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {
+    "T_pre": 24
+   },
+   "base_seed": 104000,
+   "n_reps": 500,
+   "n_failures": 0,
+   "runtime_sec": 76.7,
+   "finished": "2026-11-15T13:23:06+00:00"
+  },
+  "UA": {
+   "description": "nontrivial unit weights (selection on factor loadings); low noise",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 1.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.9,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 1.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 0.5,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 601000,
+   "n_reps": 1000,
+   "n_failures": 0,
+   "runtime_sec": 454.9,
+   "finished": "2026-11-15T13:30:41+00:00"
+  },
+  "UB": {
+   "description": "nontrivial unit weights (selection on factor loadings); high noise",
+   "params": {
+    "n_units": 100,
+    "n_months": 96,
+    "adoption_month": 60,
+    "horizon": 36,
+    "treated_share": 0.25,
+    "ps_coef": [
+     0.75,
+     0.75
+    ],
+    "ps_alpha": 0.5,
+    "ps_loading": 1.5,
+    "min_treated": 10,
+    "alpha_mean": 10.0,
+    "alpha_x": [
+     1.0,
+     0.5
+    ],
+    "alpha_sd": 1.0,
+    "common_trend": 0.01,
+    "common_season_amp": 0.5,
+    "common_ar_rho": 0.8,
+    "common_ar_sd": 0.3,
+    "beta_trend": [
+     0.1,
+     0.1
+    ],
+    "factor_rho": [
+     0.9,
+     0.9
+    ],
+    "factor_sd": [
+     1.0,
+     1.0
+    ],
+    "loading_g": [
+     [
+      0.3,
+      0.3
+     ],
+     [
+      0.3,
+      -0.3
+     ]
+    ],
+    "loading_sd": 1.5,
+    "season_amp": 1.0,
+    "season_het_sd": 0.3,
+    "rho_u": 0.9,
+    "sd_u": 1.0,
+    "sd_nu": 2.0,
+    "tau": -1.0,
+    "effect_profile": "constant",
+    "ramp_months": 12
+   },
+   "kw": {},
+   "base_seed": 602000,
+   "n_reps": 1000,
+   "n_failures": 0,
+   "runtime_sec": 369.9,
+   "finished": "2026-11-15T13:36:51+00:00"
+  }
+ },
+ "etas": [
+  1e-06,
+  0.01,
+  0.03,
+  0.1,
+  0.3,
+  1.0,
+  3.0
+ ],
+ "bootstrap": {
+  "B": {
+   "n_reps": 300,
+   "B": 100,
+   "base_seed": 102000,
+   "n_failures": 0,
+   "runtime_sec": 626.0
+  },
+  "D": {
+   "n_reps": 300,
+   "B": 100,
+   "base_seed": 104000,
+   "n_failures": 0,
+   "runtime_sec": 652.6
+  }
+ }
+}
